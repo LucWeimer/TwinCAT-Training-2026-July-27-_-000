@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.18">
+  <POU Name="MAIN" Id="{01edea7c-00b4-44bf-be55-910f6ea2a9d4}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	iCount: INT;
+	a: INT;
+	b: INT;
+	c: INT;
+	i: INT;
+	nLines: INT;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[iCount := icount + 1;
+a := b - c;
+
+FOR i := 1 TO nLines DO
+	a := SQRT(3.142)*52.6/11.75;
+END_FOR]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
